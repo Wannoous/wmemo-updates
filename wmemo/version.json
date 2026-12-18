@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "1.0",
-  "notes": "نسخة 39: آخر تحديث لتطبيق W Memo.",
-  "url": "https://github.com/Wannoous/wmemo-updates/releases/download/v39/W-Memo.39.apk",
-  "sha256": "9b20b55657d8fd3ea9f7a2873a7f0f8d8ebaa14c43f7ed70164b74257064c242",
-  "size": 2784695
+  "versionCode": 59,
+  "versionName": "2.5",
+  "notes": "نسخة 59: W Memo 2.5.",
+  "url": "https://github.com/Wannoous/wmemo-updates/releases/download/v59/W-Memo-59.apk",
+  "sha256": "ade053ef0c5a3a7c8b3909f0e7e69b5cd55c2c2346df287497e271212baefa20",
+  "size": 4407555
 }
